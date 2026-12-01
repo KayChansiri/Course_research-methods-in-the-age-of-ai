@@ -91,4 +91,11 @@ Course materials are released progressively and may be updated as the semester d
     
     [Session 2 slides](week-1402.pdf)
 
+-   **Week 16**
+
+    AI ethics • reproducibility • stakeholder communication
+    
+    [Session 1 slides](week-1601.pdf)
+    
+
 </div>
